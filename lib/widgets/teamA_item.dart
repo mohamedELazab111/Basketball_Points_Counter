@@ -11,11 +11,14 @@ class TeamAItem extends StatelessWidget {
     return Column(
       children: [
         Text('Team A', style: TextStyle(fontSize: 32)),
-        FittedBox(
-          fit: BoxFit.scaleDown,
-          child: Text(
-            BlocProvider.of<CounterCubit>(context).teamAPoints.toString(),
-            style: TextStyle(fontSize: 150),
+        SizedBox(
+          height: 200,
+          child: FittedBox(
+            fit: BoxFit.scaleDown,
+            child: Text(
+              BlocProvider.of<CounterCubit>(context).teamAPoints.toString(),
+              style: TextStyle(fontSize: 150),
+            ),
           ),
         ),
         CustomButton(
