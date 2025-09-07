@@ -12,7 +12,7 @@ class TeamBItem extends StatelessWidget {
       children: [
         Text('Team B', style: TextStyle(fontSize: 32)),
         SizedBox(
-          height: 200,
+          height: MediaQuery.sizeOf(context).height * .2,
           child: FittedBox(
             fit: BoxFit.scaleDown,
             child: Text(
